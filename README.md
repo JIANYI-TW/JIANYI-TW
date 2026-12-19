@@ -8,13 +8,24 @@
 
 ## 現在公開在跑的
 
-- [jianyi.tw](https://jianyi.tw) — 個人首頁，專案介紹都在這裡
-- [status.jianyi.tw](https://status.jianyi.tw) — 服務狀態、最近檢查時間與可用率
-- [go.jianyi.tw](https://go.jianyi.tw) — 短網址，自己用的
-- [rss.jianyi.tw](https://rss.jianyi.tw) — 把中央社與公視的新聞合成一條 RSS，訂閱一條就好
-- [form.jianyi.tw](https://form.jianyi.tw) — 聯絡表單
-- NTP 時間同步 — 伺服器在 `time.jianyi.tw`，也加入了 NTP Pool（`tw.pool.ntp.org`）
-- AdGuard Home DNS — 加密 DNS 在 `https://dns.jianyi.tw/dns-query`，擋廣告與追蹤網域
+| 服務 | 做什麼 |
+| --- | --- |
+| [jianyi.tw](https://jianyi.tw) | 個人首頁，專案介紹都在這裡 |
+| [status.jianyi.tw](https://status.jianyi.tw) | 公開服務的狀態、最近檢查時間與可用率 |
+| [go.jianyi.tw](https://go.jianyi.tw) | 短網址，自己用的，不開放註冊 |
+| [rss.jianyi.tw](https://rss.jianyi.tw) | 把中央社與公視的新聞合成一條 RSS，訂閱一條就好 |
+| [brand.jianyi.tw](https://brand.jianyi.tw) | JIANYI.Lab 的品牌規範，logo 的由來與用法 |
+| NTP 時間同步 | 伺服器在 `time.jianyi.tw`，也加入了 NTP Pool（`tw.pool.ntp.org`） |
+| AdGuard Home DNS | 加密 DNS 在 `https://dns.jianyi.tw/dns-query`，擋廣告與追蹤網域 |
+
+背後還有幾個不直接對外的小服務：每 5 分鐘檢查公開服務有沒有活著、異常時把通知寄到信箱、把交通與天氣的公開資料整理成自己好用的 API。這些在首頁的專案介紹裡有寫。
+
+## 專案大概長這樣
+
+- **網站與服務**：首頁、狀態頁、短網址、新聞 RSS、聯絡表單、品牌規範頁，多半跑在 Cloudflare Workers / Pages 上
+- **監控與通知**：健康檢查、通知中繼、憑證到期提醒，異常時寄信，不用等有人回報
+- **家裡**：Home Assistant、投影機桌面、憑證自動續期與備份
+- **學習紀錄**：股票模擬與回測的程式，練手用，不下單
 
 ## 平常碰的東西
 
@@ -30,4 +41,4 @@
 ## 聯絡
 
 - 網站：[jianyi.tw](https://jianyi.tw)
-- 留言：[form.jianyi.tw](https://form.jianyi.tw)
+- 留言：首頁右下角的聯絡表單，填好送出就好
