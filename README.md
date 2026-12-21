@@ -74,6 +74,7 @@ JIANYI.Lab 是這些東西的集合：公開的網站、好用的小工具，還
 - 網站：[jianyi.tw](https://jianyi.tw)
 - 留言：[聯絡表單](https://form.jianyi.tw)，填好送出就好
 - 服務異常：先看 [status.jianyi.tw](https://status.jianyi.tw)，多半已經在處理了
+- ORCID：[orcid.org/0009-0006-4855-3378](https://orcid.org/0009-0006-4855-3378)
 
 ---
 
