@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="logo.svg"><source media="(prefers-color-scheme: light)" srcset="logo-light.svg"><img src="logo.svg" alt="JIANYI.Lab" width="420"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="logo-animated.svg"><source media="(prefers-color-scheme: light)" srcset="logo-light-animated.svg"><img src="logo-animated.svg" alt="JIANYI.Lab" width="420"></picture></p>
 
 <p align="center"><strong>日出港灣，希望靠岸。</strong></p>
 
