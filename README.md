@@ -16,6 +16,13 @@
   <a href="https://jianyi.tw/#contact">聯絡我</a>
 </p>
 
+<p align="center">
+  <a href="https://jianyi.tw"><img src="https://img.shields.io/badge/%E5%AE%98%E7%B6%B2-jianyi.tw-f5b942?style=flat-square" alt="官網"></a>
+  <a href="https://status.jianyi.tw"><img src="https://img.shields.io/badge/%E6%9C%8D%E5%8B%99%E7%8B%80%E6%85%8B-status-2bb3c0?style=flat-square" alt="服務狀態"></a>
+  <a href="https://brand.jianyi.tw"><img src="https://img.shields.io/badge/%E5%93%81%E7%89%8C%E8%A6%8F%E7%AF%84-brand-2bb3c0?style=flat-square" alt="品牌規範"></a>
+  <a href="https://form.jianyi.tw"><img src="https://img.shields.io/badge/%E5%AE%89%E5%85%A8%E5%9B%9E%E5%A0%B1-form-f5b942?style=flat-square" alt="安全回報"></a>
+</p>
+
 ---
 
 我是做寬頻網路的，平常處理連線、路由、防火牆，也把家裡和雲端的服務自己架、自己顧。
