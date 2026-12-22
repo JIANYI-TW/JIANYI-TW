@@ -38,7 +38,6 @@ JIANYI.Lab 是這些東西的集合：公開的網站、好用的小工具，還
 | 官網 | 專案與服務介紹，Lab 的門面 | [jianyi.tw](https://jianyi.tw) |
 | 服務狀態 | 各服務即時狀態、檢查時間與可用率 | [status.jianyi.tw](https://status.jianyi.tw) |
 | 短網址 | 把長連結縮短，方便分享 | [go.jianyi.tw](https://go.jianyi.tw) |
-| 新聞 RSS | 彙整 59 個台灣媒體來源，一次看完 | [rss.jianyi.tw](https://rss.jianyi.tw) |
 | 品牌規範 | 標誌的由來、用法與下載 | [brand.jianyi.tw](https://brand.jianyi.tw) |
 | 聯絡表單 | 有事找我，從這裡留言 | [form.jianyi.tw](https://form.jianyi.tw) |
 | 通知轉發 | 把系統通知整理好，再送到對的地方 | [relay.jianyi.tw](https://relay.jianyi.tw) |
