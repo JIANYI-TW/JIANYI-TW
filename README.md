@@ -86,3 +86,20 @@ JIANYI.Lab 是這些東西的集合：公開的網站、好用的小工具，還
 ---
 
 <p align="center">© JIANYI.Lab · 日出港灣，希望靠岸</p>
+
+---
+
+## English
+
+**Sunrise over the harbour, hope comes ashore.**
+
+Network operations · Self-hosted services · Keeping systems steady
+
+I work in broadband networking — connectivity, routing and firewalls — and I self-host and maintain services at home and in the cloud. JIANYI.Lab brings them together: public websites, handy tools, and the monitoring and automation running quietly behind them.
+
+Keep systems stable, explain things plainly, and make failures traceable. Complexity stays with me; simplicity goes to the people using it.
+
+- Website: https://jianyi.tw
+- Service status: https://status.jianyi.tw
+- Brand guidelines: https://brand.jianyi.tw
+- Contact: https://jianyi.tw/#contact
