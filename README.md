@@ -24,8 +24,8 @@
 
 <p align="center">
   <a href="https://jianyi.tw/"><img src="https://img.shields.io/badge/%E5%AE%98%E7%B6%B2-jianyi.tw-f5b942?style=flat-square" alt="官網 jianyi.tw"></a>
-  <a href="https://jianyi.tw/tools/"><img src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-112-2bb3c0?style=flat-square" alt="工具 112"></a>
-  <a href="https://api.jianyi.tw/"><img src="https://img.shields.io/badge/API-api.jianyi.tw-2bb3c0?style=flat-square" alt="API api.jianyi.tw"></a>
+  <a href="https://jianyi.tw/tools/"><img src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7-139-2bb3c0?style=flat-square" alt="工具 139"></a>
+  <a href="https://api.jianyi.tw/"><img src="https://img.shields.io/badge/API%E5%B7%A5%E5%85%B7-112-2bb3c0?style=flat-square" alt="API 工具 112"></a>
   <a href="https://jianyi.tw/status/"><img src="https://img.shields.io/badge/%E6%9C%8D%E5%8B%99%E7%8B%80%E6%85%8B-status-f5b942?style=flat-square" alt="服務狀態"></a>
 </p>
 
@@ -35,7 +35,7 @@
 
 JIANYI.Lab 就是這樣一個地方。它把寬頻網路的日常、家裡與雲端的自架服務，一件一件顧好、寫清楚、收進同一個網站裡。連線、路由、防火牆是它的日常，監控、備份、自動化是它的守夜。沒有華麗的口號——系統穩、話說明白、出事查得到原因，就是它給自己的標準。
 
-一個網站、四種語言、112 個小工具、九項公開服務，還有一群在背後默默跑的健康檢查與告警。這裡的每一樣東西，都是真的在跑、真的能用，也真的有人在顧。
+一個網站、四種語言、139 個小工具、112 個 API 工具、九項公開服務，還有一群在背後默默跑的健康檢查與告警。這裡的每一樣東西，都是真的在跑、真的能用，也真的有人在顧。
 
 > 把複雜留給自己，把簡單留給用的人。
 
@@ -46,11 +46,11 @@ JIANYI.Lab 就是這樣一個地方。它把寬頻網路的日常、家裡與雲
 | 服務 | 在做什麼 | 連結 |
 | --- | --- | --- |
 | 官網 | 專案與服務介紹，Lab 的門面 | [jianyi.tw](https://jianyi.tw/) |
-| 工具 | 112 個本機小工具，資料不離開瀏覽器 | [/tools/](https://jianyi.tw/tools/) |
+| 工具 | 139 個本機小工具，資料不離開瀏覽器 | [/tools/](https://jianyi.tw/tools/) |
 | DNS | 公開 DNS 服務與近期查詢資訊，每次打開即更新 | [/dns/](https://jianyi.tw/dns/) |
 | NTP | 公開時間伺服器，加入 NTP Pool 公益分享 | [/ntp/](https://jianyi.tw/ntp/) |
 | 短網址 | 把長連結縮短，附預覽與濫用防護 | [/go/](https://jianyi.tw/go/) |
-| API | 專屬入口 api.jianyi.tw，錯誤碼逐一詳細說明 | [api.jianyi.tw](https://api.jianyi.tw/) |
+| API | 112 個 API 工具，專屬入口 api.jianyi.tw，錯誤碼逐一詳細說明 | [api.jianyi.tw](https://api.jianyi.tw/) |
 | 品牌規範 | 標誌的由來、用法、色票與母檔下載 | [/brand/](https://jianyi.tw/brand/) |
 | 服務狀態 | 各服務即時狀態、檢查時間與可用率 | [/status/](https://jianyi.tw/status/) |
 | 聯絡我 | 有事找 Lab，從這裡留言；錯誤編號會自動帶上 | [/contact/](https://jianyi.tw/contact/) |
@@ -103,7 +103,7 @@ JIANYI.Lab 就是這樣一個地方。它把寬頻網路的日常、家裡與雲
 
 Network operations · Self-hosted services · Keeping systems steady
 
-Before the harbour is fully lit, the ships are already on their way in. JIANYI.Lab keeps that same quiet discipline: broadband networking by day — connectivity, routing and firewalls — and self-hosted services at home and in the cloud, gathered into one site in four languages, with 112 handy tools, nine public services, and the monitoring and automation standing watch behind them. The API lives at [api.jianyi.tw](https://api.jianyi.tw/), with documentation at [jianyi.tw/api/](https://jianyi.tw/api/). Keep systems stable, explain things plainly, and make every failure traceable — complexity stays here; simplicity goes to the people using it.
+Before the harbour is fully lit, the ships are already on their way in. JIANYI.Lab keeps that same quiet discipline: broadband networking by day — connectivity, routing and firewalls — and self-hosted services at home and in the cloud, gathered into one site in four languages, with 139 handy tools, 112 API tools, nine public services, and the monitoring and automation standing watch behind them. The API lives at [api.jianyi.tw](https://api.jianyi.tw/), with documentation at [jianyi.tw/api/](https://jianyi.tw/api/). Keep systems stable, explain things plainly, and make every failure traceable — complexity stays here; simplicity goes to the people using it.
 
 - Website: https://jianyi.tw/en/
 - Tools: https://jianyi.tw/en/tools/
@@ -120,7 +120,7 @@ Before the harbour is fully lit, the ships are already on their way in. JIANYI.L
 
 ネットワーク運用 · セルフホスト · システムを安定させる
 
-港がまだ薄明かりのうちに、船はもう岸へ向かっています。JIANYI.Lab も同じ静けさで運用されています。ブロードバンドネットワークの日常——接続、ルーティング、ファイアウォール——と、自宅とクラウドで自ら構築・運用するサービスを、4言語対応の一つのサイトにまとめました。112の便利ツール、9つの公開サービス、そして背後で静かに見守る監視と自動化。API の入口は [api.jianyi.tw](https://api.jianyi.tw/)、ドキュメントは [jianyi.tw/ja/api/](https://jianyi.tw/ja/api/) です。複雑さはここに残し、シンプルさを使う人へ。
+港がまだ薄明かりのうちに、船はもう岸へ向かっています。JIANYI.Lab も同じ静けさで運用されています。ブロードバンドネットワークの日常——接続、ルーティング、ファイアウォール——と、自宅とクラウドで自ら構築・運用するサービスを、4言語対応の一つのサイトにまとめました。139の便利ツール、112のAPIツール、9つの公開サービス、そして背後で静かに見守る監視と自動化。API の入口は [api.jianyi.tw](https://api.jianyi.tw/)、ドキュメントは [jianyi.tw/ja/api/](https://jianyi.tw/ja/api/) です。複雑さはここに残し、シンプルさを使う人へ。
 
 - ウェブサイト: https://jianyi.tw/ja/
 - ツール: https://jianyi.tw/ja/tools/
@@ -137,7 +137,7 @@ Before the harbour is fully lit, the ships are already on their way in. JIANYI.L
 
 네트워크 운영 · 셀프 호스팅 · 시스템을 안정적으로
 
-항구가 아직 다 밝아지기 전에, 배는 이미 해안을 향해 오고 있습니다. JIANYI.Lab도 같은 조용한 규율로 운영됩니다. 브로드밴드 네트워크의 일상——연결, 라우팅, 방화벽——과 집과 클라우드에서 직접 구축하고 운영하는 서비스를 4개 언어로 하나의 사이트에 모았습니다. 112개의 도구, 9개의 공개 서비스, 그리고 뒤에서 조용히 지켜보는 모니터링과 자동화. API 입구는 [api.jianyi.tw](https://api.jianyi.tw/), 문서는 [jianyi.tw/ko/api/](https://jianyi.tw/ko/api/)입니다. 복잡함은 여기에 남기고, 단순함은 사용하는 사람에게.
+항구가 아직 다 밝아지기 전에, 배는 이미 해안을 향해 오고 있습니다. JIANYI.Lab도 같은 조용한 규율로 운영됩니다. 브로드밴드 네트워크의 일상——연결, 라우팅, 방화벽——과 집과 클라우드에서 직접 구축하고 운영하는 서비스를 4개 언어로 하나의 사이트에 모았습니다. 139개의 도구, 112개의 API 도구, 9개의 공개 서비스, 그리고 뒤에서 조용히 지켜보는 모니터링과 자동화. API 입구는 [api.jianyi.tw](https://api.jianyi.tw/), 문서는 [jianyi.tw/ko/api/](https://jianyi.tw/ko/api/)입니다. 복잡함은 여기에 남기고, 단순함은 사용하는 사람에게.
 
 - 웹사이트: https://jianyi.tw/ko/
 - 도구: https://jianyi.tw/ko/tools/
